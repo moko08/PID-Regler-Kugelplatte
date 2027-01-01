@@ -1,6 +1,6 @@
 # Fertigung
 
-- [`Stueckliste.csv`](Stueckliste.csv): alle Teile, sortiert nach Platinen und Mechanik
+- [`Stueckliste.csv`](Stueckliste.csv): alle Teile, sortiert nach Platinen und Mechanik. Bei der Elektronik steht die Bestellnummer von Mouser dabei, gleichwertige Teile gehen auch
 - `3D-Druck/`: alle Druckteile. Die Zahl am Anfang des Dateinamens sagt, wie oft man das Teil braucht
 - `gerber/`: je eine ZIP für die zwei Platinen
 
@@ -39,6 +39,7 @@ Das muss der Hersteller mindestens können:
 
 - Bahnbreite 0,2 mm, Abstand 0,2 mm
 - Bohrung 0,3 mm, Via außen 0,7 mm
+- Lötstopplack 0,15 mm breit zwischen den Beinchen von U1
 - Kupfer bis 0,18 mm an die zwei Führungslöcher der USB-C-Buchse
 
 Löten von Hand: [Platinen](../platine/README.md)

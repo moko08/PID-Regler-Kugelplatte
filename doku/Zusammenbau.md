@@ -26,7 +26,7 @@
 | Magnet 5 x 2 mm | 8 | |
 | Scheibe aus klarem Acrylglas oder Glas | 1 | 150 mm rund, 4 mm dick, Kante glatt. Mit 3 mm geht es auch, dann in [`konfig.h`](../firmware/include/konfig.h) `BALL_ABSTAND` auf 17.2 ändern |
 | Gummifuß, selbstklebend | 4 | 10 mm rund, mindestens 3 mm hoch |
-| Flachbandkabel 10-polig mit 2 Pfostensteckern 2x5 | 1 | etwa 15 cm |
+| Flachbandkabel 10-polig mit 2 Pfostensteckern 2x5 | 1 | etwa 15 cm, ein Stecker kommt erst beim Zusammenbau drauf |
 
 Die Druckdateien liegen in [`fertigung/3D-Druck`](../fertigung/3D-Druck), das Modell zum Ändern ist [`mechanik/Kugel_auf_Platte.step`](../mechanik/Kugel_auf_Platte.step).
 
@@ -41,7 +41,7 @@ Die Druckdateien liegen in [`fertigung/3D-Druck`](../fertigung/3D-Druck), das Mo
 ## 2. Sockel
 
 1. Säule von innen mit 4 Schrauben M3 x 12 auf das Gehäuse schrauben. Die zwei Arme der Säule stehen links und rechts.
-2. Flachbandkabel durch den Schlitz fädeln und **erst dann** den zweiten Stecker aufpressen. Mit Stecker passt es nicht durch. Die markierte Ader ist an beiden Steckern Pin 1.
+2. Flachbandkabel durch den Schlitz fädeln und **erst dann** den zweiten Stecker aufpressen. Mit Stecker passt es nicht durch. Bei einem fertigen Kabel deshalb einen Stecker knapp abschneiden und hier einen neuen aufpressen, am besten im Schraubstock. Die markierte Ader ist an beiden Steckern Pin 1.
 3. Gehäuse umdrehen und die Servos mit ihren Laschen in die Schlitze schieben, bis sie anstehen. Beim linken Servo zeigt die Welle nach hinten, beim vorderen nach links. In jeden Block eine Schraube M3 x 10 mit Scheibe drehen: Die Scheibe steht über den Schlitz hinaus und hält die Lasche fest. Die Löcher in den Laschen braucht man nicht.
 
 ![Gehäuse von unten: ein Servo eingebaut, einer herausgezogen](../bilder/Servos.png)

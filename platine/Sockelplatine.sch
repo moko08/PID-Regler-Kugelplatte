@@ -21,39 +21,39 @@
 <text x="-1.9" y="2.3" size="0.8" layer="25" ratio="15">&gt;NAME</text>
 <text x="-1.9" y="-2.9" size="0.6" layer="27">&gt;VALUE</text>
 </package>
-<package name="SOIC24W">
-<description>SOIC24W</description>
-<smd name="1" x="-6.985" y="-4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="13" x="6.985" y="4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="2" x="-5.715" y="-4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="14" x="5.715" y="4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="3" x="-4.445" y="-4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="15" x="4.445" y="4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="4" x="-3.175" y="-4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="16" x="3.175" y="4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="5" x="-1.905" y="-4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="17" x="1.905" y="4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="6" x="-0.635" y="-4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="18" x="0.635" y="4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="7" x="0.635" y="-4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="19" x="-0.635" y="4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="8" x="1.905" y="-4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="20" x="-1.905" y="4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="9" x="3.175" y="-4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="21" x="-3.175" y="4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="10" x="4.445" y="-4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="22" x="-4.445" y="4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="11" x="5.715" y="-4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="23" x="-5.715" y="4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="12" x="6.985" y="-4.75" dx="0.6" dy="2.1" layer="1"/>
-<smd name="24" x="-6.985" y="4.75" dx="0.6" dy="2.1" layer="1"/>
-<wire x1="-7.7" y1="-3.75" x2="7.7" y2="-3.75" width="0.1" layer="51"/>
-<wire x1="7.7" y1="-3.75" x2="7.7" y2="3.75" width="0.1" layer="51"/>
-<wire x1="7.7" y1="3.75" x2="-7.7" y2="3.75" width="0.1" layer="51"/>
-<wire x1="-7.7" y1="3.75" x2="-7.7" y2="-3.75" width="0.1" layer="51"/>
-<circle x="-7.585" y="-4.75" radius="0.1" width="0.15" layer="21"/>
-<text x="-7.7" y="4.15" size="0.8" layer="25" ratio="15">&gt;NAME</text>
-<text x="-7.7" y="-4.75" size="0.6" layer="27">&gt;VALUE</text>
+<package name="SSOP24">
+<description>SSOP24</description>
+<smd name="1" x="-3.575" y="-3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="13" x="3.575" y="3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="2" x="-2.925" y="-3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="14" x="2.925" y="3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="3" x="-2.275" y="-3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="15" x="2.275" y="3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="4" x="-1.625" y="-3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="16" x="1.625" y="3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="5" x="-0.975" y="-3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="17" x="0.975" y="3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="6" x="-0.325" y="-3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="18" x="0.325" y="3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="7" x="0.325" y="-3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="19" x="-0.325" y="3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="8" x="0.975" y="-3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="20" x="-0.975" y="3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="9" x="1.625" y="-3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="21" x="-1.625" y="3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="10" x="2.275" y="-3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="22" x="-2.275" y="3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="11" x="2.925" y="-3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="23" x="-2.925" y="3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="12" x="3.575" y="-3.65" dx="0.4" dy="2.1" layer="1"/>
+<smd name="24" x="-3.575" y="3.65" dx="0.4" dy="2.1" layer="1"/>
+<wire x1="-4.25" y1="-2.2" x2="4.25" y2="-2.2" width="0.1" layer="51"/>
+<wire x1="4.25" y1="-2.2" x2="4.25" y2="2.2" width="0.1" layer="51"/>
+<wire x1="4.25" y1="2.2" x2="-4.25" y2="2.2" width="0.1" layer="51"/>
+<wire x1="-4.25" y1="2.2" x2="-4.25" y2="-2.2" width="0.1" layer="51"/>
+<circle x="-3.575" y="-2.3" radius="0.1" width="0.15" layer="21"/>
+<text x="-4.25" y="2.6" size="0.8" layer="25" ratio="15">&gt;NAME</text>
+<text x="-4.25" y="-3.2" size="0.6" layer="27">&gt;VALUE</text>
 </package>
 <package name="R0805">
 <description>R0805</description>
@@ -90,16 +90,16 @@
 <text x="-0.65" y="1.85" size="0.8" layer="25" ratio="15">&gt;NAME</text>
 <text x="-0.65" y="-2.45" size="0.6" layer="27">&gt;VALUE</text>
 </package>
-<package name="ELKO_D6">
-<description>ELKO_D6</description>
+<package name="ELKO_D8_RM2.5">
+<description>ELKO_D8_RM2.5</description>
 <pad name="1" x="-1.25" y="0" drill="0.8" diameter="1.7" shape="round"/>
 <pad name="2" x="1.25" y="0" drill="0.8" diameter="1.7" shape="round"/>
-<wire x1="-3.15" y1="-3.15" x2="3.15" y2="-3.15" width="0.1" layer="51"/>
-<wire x1="3.15" y1="-3.15" x2="3.15" y2="3.15" width="0.1" layer="51"/>
-<wire x1="3.15" y1="3.15" x2="-3.15" y2="3.15" width="0.1" layer="51"/>
-<wire x1="-3.15" y1="3.15" x2="-3.15" y2="-3.15" width="0.1" layer="51"/>
-<text x="-3.15" y="3.55" size="0.8" layer="25" ratio="15">&gt;NAME</text>
-<text x="-3.15" y="-4.15" size="0.6" layer="27">&gt;VALUE</text>
+<wire x1="-4" y1="-4" x2="4" y2="-4" width="0.1" layer="51"/>
+<wire x1="4" y1="-4" x2="4" y2="4" width="0.1" layer="51"/>
+<wire x1="4" y1="4" x2="-4" y2="4" width="0.1" layer="51"/>
+<wire x1="-4" y1="4" x2="-4" y2="-4" width="0.1" layer="51"/>
+<text x="-4" y="4.4" size="0.8" layer="25" ratio="15">&gt;NAME</text>
+<text x="-4" y="-5" size="0.6" layer="27">&gt;VALUE</text>
 </package>
 <package name="ELKO_D8">
 <description>ELKO_D8</description>
@@ -340,7 +340,7 @@
 <text x="-5.08" y="3.14" size="1.778" layer="95">&gt;NAME</text>
 <text x="-5.08" y="-4.44" size="1.27" layer="96">&gt;VALUE</text>
 </symbol>
-<symbol name="AO3400A">
+<symbol name="SI2302DDS">
 <wire x1="-5.08" y1="-2.54" x2="5.08" y2="-2.54" width="0.254" layer="94"/>
 <wire x1="5.08" y1="-2.54" x2="5.08" y2="5.08" width="0.254" layer="94"/>
 <wire x1="5.08" y1="5.08" x2="-5.08" y2="5.08" width="0.254" layer="94"/>
@@ -493,7 +493,7 @@
 </deviceset>
 <deviceset name="CD74HC4067" prefix="U" uservalue="yes">
 <gates><gate name="G$1" symbol="CD74HC4067" x="0" y="0"/></gates>
-<devices><device name="" package="SOIC24W">
+<devices><device name="" package="SSOP24">
 <connects>
 <connect gate="G$1" pin="I0" pad="9"/>
 <connect gate="G$1" pin="I1" pad="8"/>
@@ -543,8 +543,8 @@
 <technologies><technology name=""></technology></technologies>
 </device></devices>
 </deviceset>
-<deviceset name="AO3400A" prefix="Q" uservalue="yes">
-<gates><gate name="G$1" symbol="AO3400A" x="0" y="0"/></gates>
+<deviceset name="SI2302DDS" prefix="Q" uservalue="yes">
+<gates><gate name="G$1" symbol="SI2302DDS" x="0" y="0"/></gates>
 <devices><device name="" package="SOT23">
 <connects>
 <connect gate="G$1" pin="G" pad="1"/>
@@ -556,7 +556,7 @@
 </deviceset>
 <deviceset name="ELKO" prefix="C" uservalue="yes">
 <gates><gate name="G$1" symbol="ELKO" x="0" y="0"/></gates>
-<devices><device name="" package="ELKO_D6">
+<devices><device name="" package="ELKO_D8_RM2.5">
 <connects>
 <connect gate="G$1" pin="+" pad="1"/>
 <connect gate="G$1" pin="-" pad="2"/>

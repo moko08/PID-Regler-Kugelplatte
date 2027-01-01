@@ -18,7 +18,7 @@ Bestellen: [Fertigung](../fertigung/README.md#platinen-bestellen)
 
 ## Sensorplatine löten
 
-1. Zuerst die Unterseite: U1 (Punkt = Pin 1), Q17, dann die Widerstände und C1.
+1. Zuerst auf der Unterseite U1 (Punkt = Pin 1). Seine Beinchen stehen eng: Flussmittel auftragen, zwei gegenüberliegende Ecken anlöten, ausrichten, dann mit wenig Zinn die Reihen entlangfahren. Brücken mit Entlötlitze wegnehmen und alles mit der Lupe prüfen. Danach Q17, die Widerstände und C1.
 2. Wannenstecker J1 von unten einsetzen, die Einkerbung wie im Aufdruck. Pin 1 ist das eckige Lötauge.
 3. Elko C2 von unten, **Minusstreifen auf die Seite ohne Plus-Zeichen.**
 4. Zuletzt oben die LEDs und Fototransistoren. Die hellen sind die LEDs (D), die schwarzen die Fototransistoren (Q). **Bei beiden kommt das lange Bein zum Punkt.**
@@ -60,4 +60,4 @@ Immer zwei LEDs hängen hintereinander mit 120 Ω an 5 V, das sind etwa 19 mA. Q
 
 ## Quellen
 
-Anschlüsse und Werte aus den Datenblättern: [TEFT4300](https://www.vishay.com/docs/81549/teft4300.pdf), [TSAL4400](https://www.vishay.com/docs/81006/tsal4400.pdf), [CD74HC4067](https://www.ti.com/lit/ds/symlink/cd74hc4067.pdf). Schaltung, Bibliothek und Platinen sind selbst gezeichnet.
+Anschlüsse und Werte aus den Datenblättern: [TEFT4300](https://www.vishay.com/docs/81549/teft4300.pdf), [TSAL4400](https://www.vishay.com/docs/81006/tsal4400.pdf), [CD74HC4067](https://www.ti.com/lit/ds/symlink/cd74hc4067.pdf), [SI2302DDS](https://www.vishay.com/docs/63653/si2302dds.pdf). Schaltung, Bibliothek und Platinen sind selbst gezeichnet.
