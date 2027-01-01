@@ -24,7 +24,7 @@ C1;1;Elko 470 uF 10 V;8 mm rund, hoechstens 11,5 mm hoch, Raster 3,5 mm;667-EEU-
 C2 C6;2;100 nF;0805;603-CC805KRX7R9BB104;
 C3 C4 C5;3;22 uF 10 V;0805;81-GRM21BR61A226ME4L;
 C7;1;1 uF;0805;187-CL21B105KBFNNNE;
-Mechanik;1;Tischtennisball 40 mm;;;weiss oder orange
+Mechanik;1;Tischtennisball 40 mm;;;weiss oder orange, am besten ohne Aufdruck. Dunkle Schrift stoert die Lichtsensoren
 ;1;Scheibe klares Acrylglas oder Glas;150 mm rund, 4 mm dick;;Kante glatt, nicht scharf
 ;2;Servo MG90S;;;mit Metallgetriebe und einarmigem Hebel
 ;4;Skate-Lager 608;8 x 22 x 7 mm;;
