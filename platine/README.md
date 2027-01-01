@@ -56,7 +56,7 @@ Servo X hängt an GPIO 11, Servo Y an GPIO 12.
 
 ## So messen die Sensoren
 
-Immer zwei LEDs hängen hintereinander mit 120 Ω an 5 V, das sind etwa 19 mA. Q17 schaltet alle zusammen ein und aus. Der ESP32 misst jeden Fototransistor einmal mit und einmal ohne LED-Licht und nimmt den Unterschied. So stören Lampen und Tageslicht kaum. Mit Bauteilen wie im Datenblatt kommen bei einem Ball knapp 1 V und beim weißen Blatt gut 1,5 V an, messen kann der ESP32 bis etwa 3 V. Der Umschalter U1 legt die 16 Fototransistoren nacheinander auf einen Messeingang.
+Immer zwei LEDs hängen hintereinander mit 120 Ω an 5 V, das sind etwa 19 mA. Q17 schaltet alle zusammen ein und aus. Der ESP32 misst jeden Fototransistor einmal mit und einmal ohne LED-Licht und nimmt den Unterschied. So stören Lampen und Tageslicht kaum. Mit Bauteilen wie im Datenblatt kommen bei einem Ball etwa 1,2 V und beim weißen Blatt etwa 1,5 V an, messen kann der ESP32 bis etwa 3 V. Der Umschalter U1 legt die 16 Fototransistoren nacheinander auf einen Messeingang.
 
 ## Quellen
 

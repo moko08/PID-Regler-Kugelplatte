@@ -56,7 +56,7 @@ Die Platte sitzt auf einem Kreuzgelenk aus vier Skate-Lagern, wie beim Gimbal de
 |---|---|
 | Controller | ESP32-S3-DevKitC-1, auf Buchsenleisten gesteckt |
 | Ball | Tischtennisball 40 mm, weiß oder orange |
-| Platte | Glas oder klares Acrylglas, 150 mm rund, 3 mm dick, ohne Rand |
+| Platte | Klares Acrylglas oder Glas, 150 mm rund, 4 mm dick, ohne Rand |
 | Lichtsensoren | 16x TSAL4400 und TEFT4300 im Raster 32 mm |
 | Antrieb | 2 Servos MG90S, kippen die Platte höchstens 10° |
 | Gelenk | 4 Skate-Lager 608 |

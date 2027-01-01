@@ -9,15 +9,15 @@ class Simulation {
   bool da = false; float x = 30, y = -20, hoch = 0, vx = 0, vy = 0, vz = 0;    // Ball in mm und m/s, hoch = Luft unter dem Ball
   bool liegt = true, unten = false; float tischX = .8f, tischY = -.5f;          // liegt = Ball ist im Spiel, unten = heruntergefallen. Der Tisch steht etwas schief, in Grad
 
-  explicit Simulation(const Ortung& modell) : licht(modell) { for (int k = 0; k < 16; k++) { gut[k] = 1 + rausche(.05f); leer[k] = .37f + rausche(.06f); } }
+  explicit Simulation(const Ortung& modell) : licht(modell) { for (int k = 0; k < 16; k++) { gut[k] = 1 + rausche(.05f); leer[k] = .36f + rausche(.06f); } }
   bool start() { return da = true; }
   void hoere(const char* befehl) { if (!strcmp(befehl, "leer")) leerTakte = 260; if (!strcmp(befehl, "blatt")) blattTakte = 260; if (!strcmp(befehl, "wurf")) wirf(15, -10, 60, .06f, .04f); }    // beim Abgleich den Ball kurz wegnehmen oder das Blatt auflegen
   void wirf(float px, float py, float ph, float wx, float wy) { x = px; y = py; hoch = ph; vx = wx; vy = wy; vz = sx = sy = 0; liegt = true; unten = false; }
 
   Messung lies() {
     Messung m; if (!da) return m;
-    float s[16] = {}, volt = .9f;                        // hellster Sensor in Volt bei Ball und Blatt, aus den Datenblaettern gerechnet. leer = Spiegelung am Glas
-    if (blattTakte) { blattTakte--; volt = 1.27f; for (int k = 0; k < 16; k++) s[k] = licht.blatt[k]; }
+    float s[16] = {}, volt = .8f;                        // hellster Sensor in Volt bei Ball und Blatt, aus den Datenblaettern gerechnet. leer = Spiegelung am Glas
+    if (blattTakte) { blattTakte--; volt = 1.15f; for (int k = 0; k < 16; k++) s[k] = licht.blatt[k]; }
     else if (leerTakte) leerTakte--;
     else if (liegt && !unten && hoch < 120) licht.erwarte(x, y, hoch, s);
     for (int k = 0; k < 16; k++) { m.s[k] = fminf(hell * (leer[k] + volt * gut[k] * s[k]), 3.1f) + rausche(.004f); if (m.s[k] > LICHT_VOLL) m.geblendet = true; }
@@ -43,7 +43,7 @@ class Simulation {
   float kippX() const { return platte[0] / RAD; }
 
  private:
-  static constexpr float RAD = .01745329f, HOEHE = .0839f, SPRUNG = .85f, REIBUNG = .25f;
+  static constexpr float RAD = .01745329f, HOEHE = .0849f, SPRUNG = .85f, REIBUNG = .25f;
   const Ortung& licht; float gut[16], leer[16], servo[2] = {}, ziel[2] = {}, lage[2] = {}, platte[2] = {}, om[2] = {}, sx = 0, sy = 0, weg = 0; int leerTakte = 0, blattTakte = 0; uint32_t n = 0, z = 2463534242u;
   static void rolle(float& lage, float& v, float& dreh, float a) {
     float reib = .6f * 9.81f * .004f; v += a * .001f; v -= begrenze(v, -reib * .001f, reib * .001f); lage += v; dreh = v;       // v in m/s, 1 ms: mm

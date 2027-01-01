@@ -26,7 +26,7 @@ static Sprung sprung(Anlage& a, int achse, float ziel) {
 }
 int main() {
   { float u = 0; for (float k = -KIPP_MAX; k <= KIPP_MAX; k += 1) { float w = servoWinkel(k); if (fabsf(w) > u) u = fabsf(w); } printf("Servo: 0 Grad -> %.2f, 8 Grad -> %.1f, -8 Grad -> %.1f\n", servoWinkel(0), servoWinkel(8), servoWinkel(-8)); pruef(fabsf(servoWinkel(0)) < .01f && servoWinkel(8) > 23 && servoWinkel(8) < 26 && servoWinkel(-8) < -23, "Servowinkel"); }
-  struct Fall { const char* name; float led, sensor, abstand; } faelle[] = {{"Bauteile wie im Datenblatt", 25, 30, 17.2f}, {"LED enger, Sensor weiter, 0,7 mm hoeher", 21.3f, 34.5f, 17.9f}, {"LED weiter, Sensor enger, 0,7 mm tiefer", 28.7f, 25.5f, 16.5f}};
+  struct Fall { const char* name; float led, sensor, abstand; } faelle[] = {{"Bauteile wie im Datenblatt", 25, 30, 18.2f}, {"LED enger, Sensor weiter, 0,7 mm hoeher", 21.3f, 34.5f, 18.9f}, {"LED weiter, Sensor enger, 0,7 mm tiefer", 28.7f, 25.5f, 17.5f}};
   for (auto& f : faelle) {
     printf("\n== %s\n", f.name);
     auto licht = std::make_unique<Ortung>(f.led, f.sensor, f.abstand); licht->baue();

@@ -22,7 +22,7 @@ R3 R4;2;220 Ohm;0805;
 C1;1;Elko 470 uF 10 V;8 mm rund, hoechstens 11,5 mm hoch;
 C2;1;100 nF;0805;
 Mechanik;1;Tischtennisball 40 mm;;weiss oder orange
-;1;Scheibe Glas oder klares Acrylglas;150 mm rund, 3 mm dick;Kante rund geschliffen
+;1;Scheibe klares Acrylglas oder Glas;150 mm rund, 4 mm dick;Kante glatt, nicht scharf
 ;2;Servo MG90S;;mit Metallgetriebe und einarmigem Hebel
 ;4;Skate-Lager 608;8 x 22 x 7 mm;
 ;4;Kugelgelenk M2 (Pfanne und Kugelbolzen);Kugel 4,8 mm;aus dem Modellbau, muss sich nach jeder Seite mindestens 15 Grad kippen lassen
@@ -37,4 +37,4 @@ Mechanik;1;Tischtennisball 40 mm;;weiss oder orange
 ;1;Flachbandkabel 10-polig;15 cm lang, Raster 1,27 mm;
 ;2;Pfostenstecker 2x5;Raster 2,54 mm;zum Aufpressen auf das Flachbandkabel
 ;1;USB-C-Netzteil 5 V, 2 A;mit Kabel;
-;;Filament PLA;etwa 155 g Anthrazit, 30 g Orange;
+;;Filament PLA;etwa 80 g Anthrazit, 20 g Orange;

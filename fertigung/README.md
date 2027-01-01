@@ -12,12 +12,14 @@ Eingestellt ist alles auf PLA und eine 0,4-mm-Düse. Alle Teile liegen schon ric
 
 | Druckplatte | Teile | Farbe | Filament | Zeit am P2S |
 |---|---|---|---|---|
-| 1 | Gehäuse | Anthrazit | 74 g | 2,7 h |
-| 2 | Boden | Anthrazit | 43 g | 1,4 h |
-| 3 | Säule, 4 Lagerdeckel, 4 Glashalter | Anthrazit | 38 g | 2,0 h |
-| 4 | Träger, Kreuz | Orange | 29 g | 1,6 h |
+| 1 | Gehäuse | Anthrazit | 39 g | 1,9 h |
+| 2 | Boden | Anthrazit | 14 g | 0,9 h |
+| 3 | Säule, 4 Lagerdeckel, 4 Glashalter | Anthrazit | 24 g | 1,6 h |
+| 4 | Träger, Kreuz | Orange | 22 g | 1,4 h |
 
-Für den Bambu Lab P2S liegt mit `Kugelplatte_P2S.3mf` ein fertiges Projekt dabei. Bei einem anderen Drucker die STL-Dateien nehmen: 3 Wände, 15 % Füllung, 0,2 mm Schichten.
+Zusammen sind das etwa 99 g.
+
+Für den Bambu Lab P2S liegt mit `Kugelplatte_P2S.3mf` ein fertiges Projekt dabei. Bei einem anderen Drucker die STL-Dateien nehmen: 2 Wände, 10 % Füllung, 0,2 mm Schichten. Kreuz und Lagerdeckel mit 0,12 mm Schichten, das Kreuz mit 3 Wänden.
 
 ## Platinen bestellen
 

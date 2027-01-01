@@ -24,7 +24,7 @@
 | Linsenkopfschraube M3 x 12 | 12 | schneidet sich ins Plastik |
 | Linsenkopfschraube M3 x 10 mit Scheibe M3 | 4 | Scheibe 7 mm außen |
 | Magnet 5 x 2 mm | 8 | |
-| Scheibe aus Glas oder klarem Acrylglas | 1 | 150 mm rund, 3 mm dick, Kante rund geschliffen |
+| Scheibe aus klarem Acrylglas oder Glas | 1 | 150 mm rund, 4 mm dick, Kante glatt. Mit 3 mm geht es auch, dann in [`konfig.h`](../firmware/include/konfig.h) `BALL_ABSTAND` auf 17.2 ändern |
 | Gummifuß, selbstklebend | 4 | 10 mm rund, mindestens 3 mm hoch |
 | Flachbandkabel 10-polig mit 2 Pfostensteckern 2x5 | 1 | etwa 15 cm |
 
@@ -32,8 +32,8 @@ Die Druckdateien liegen in [`fertigung/3D-Druck`](../fertigung/3D-Druck), das Mo
 
 ## 1. Vorbereiten
 
-1. **Einschmelzgewinde** mit dem Lötkolben (etwa 220 °C) langsam und gerade einsinken lassen, bis sie bündig sind: 4 in die Zapfen am Kreuz, 4 in die Stehbolzen am Boden, 2 in die Laschen am Träger, und zwar dort, wo später die Kugel sitzt: bei der linken Lasche hinten, bei der vorderen links.
-2. **Magnete:** Zuerst prüfen, dass sich jedes Paar anzieht, und die Seiten markieren. Je einen Magnet in jeden Glashalter kleben, er schließt knapp unter der Kante ab. Kleber trocknen lassen.
+1. **Einschmelzgewinde** mit dem Lötkolben (etwa 220 °C) langsam und gerade einsinken lassen, bis sie bündig sind: 4 in die Zapfen am Kreuz, 4 in die Stehbolzen am Boden, 2 in die Laschen am Träger, und zwar dort, wo später die Kugel sitzt: bei der linken Lasche hinten, bei der vorderen links. Die Löcher haben 3,0 mm. Angesetzt wird auf der Seite mit der kleinen Fase.
+2. **Magnete:** Zuerst prüfen, dass sich jedes Paar anzieht, und die Seiten markieren. Je einen Magnet ganz unten in das Loch von jedem Glashalter kleben. Darüber bleiben 2 mm frei, dort kommt später der zweite hinein. Kleber trocknen lassen.
 3. **Gummifüße** in die Mulden unter dem Boden kleben.
 4. **Kugelgelenke prüfen:** Jede Pfanne auf ihre Kugel drücken und mit der Hand kippen. Nach jeder Seite müssen mindestens 15° leicht gehen, denn kippt die Platte ganz, stehen die oberen Gelenke gut 11° schräg. Klemmt eines vorher, andere Gelenke nehmen.
 5. Beide Platinen [löten](../platine/README.md) und die [Firmware](../firmware/README.md) aufspielen.
@@ -76,6 +76,6 @@ Die Druckdateien liegen in [`fertigung/3D-Druck`](../fertigung/3D-Druck), das Mo
 2. Sockelplatine mit 4 Schrauben M2 x 4,5 auf den Boden schrauben, die USB-C-Buchse zeigt zur Öffnung.
 3. Kabel und Servos anstecken. Darauf achten, dass kein Kabel an die Servohebel kommt.
 4. Boden mit 4 Schrauben M3 x 12 festschrauben.
-5. Die anderen 4 Magnete auf die Magnete in den Glashaltern setzen, je einen kleinen Tropfen Kleber darauf und die Scheibe mittig auflegen. Nach dem Trocknen lässt sie sich abheben.
+5. Die anderen 4 Magnete auf die Magnete in den Glashaltern setzen, sie schließen oben bündig ab. Von der Unterseite der Scheibe die Schutzfolie abziehen, je einen kleinen Tropfen 2-Komponenten-Kleber auf die Magnete geben und die Scheibe mittig auflegen. Sekundenkleber macht Acrylglas oft trüb. Nach dem Trocknen lässt sie sich abheben.
 
 Weiter geht es mit dem [Einrichten](Einrichten.md).

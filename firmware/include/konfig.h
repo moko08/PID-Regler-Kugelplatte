@@ -27,13 +27,13 @@
 #ifndef KIPP_MAX
 #define KIPP_MAX 10.0f                   // weiter kippt die Platte nie, in Grad
 #endif
-#define PLATTE_RADIUS 75.0f              // Glasscheibe
+#define PLATTE_RADIUS 75.0f              // runde Scheibe
 #define FLUG_ZEIT 0.6f                   // so lange rechnet die Platte weiter, wo der Ball ist, wenn er gerade huepft
 
 // Lichtsensoren: 4 x 4 Paare aus IR-LED und Fototransistor
 #define SENSOR_RASTER 32.0f              // Abstand der Paare
 #define PAAR_ABSTAND 5.0f                // LED bis Fototransistor im Paar
-#define BALL_ABSTAND 17.2f               // Kopf der LEDs bis Unterseite vom Ball
+#define BALL_ABSTAND 18.2f               // Kopf der LEDs bis Unterseite vom Ball, mit 4 mm dicker Scheibe. Bei 3 mm: 17.2f
 #define LED_WINKEL 25.0f                 // halber Oeffnungswinkel laut Datenblatt (TSAL4400)
 #define SENSOR_WINKEL 30.0f              // halber Oeffnungswinkel laut Datenblatt (TEFT4300)
 #define LICHT_SCHWELLE 0.04f             // ab so viel Volt liegt ein Ball auf der Platte
