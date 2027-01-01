@@ -21,6 +21,22 @@ Zusammen sind das etwa 99 g.
 
 Für den Bambu Lab P2S liegt mit `Kugelplatte_P2S.3mf` ein fertiges Projekt dabei. Bei einem anderen Drucker die STL-Dateien nehmen: 2 Wände, 10 % Füllung, 0,2 mm Schichten. Kreuz und Lagerdeckel mit 0,12 mm Schichten, das Kreuz mit 3 Wänden.
 
+### Kugelgelenke selber drucken
+
+Statt gekaufter Kugelgelenke und Gewindestangen kann man die Teile aus `3D-Druck/Kugelgelenke/` drucken. Stand: am Computer geprüft, noch nicht gedruckt. Man braucht dafür eine **0,2-mm-Düse** und 4 Schrauben M2 x 4,5 mehr.
+
+![Gedruckte Stange mit Kugel](../bilder/Kugelgelenk_gedruckt.png)
+
+| Teil | Anzahl | Datei |
+|---|---|---|
+| Passprobe | 1 | `1x_Passprobe.stl` |
+| Kugel 7 mm | 4 | `4x_Kugel.stl` |
+| Stange 58 mm | 2 | `2x_Stange_1_eng.stl`, `2x_Stange_2_mittel.stl` oder `2x_Stange_3_weit.stl` |
+
+- Einstellungen: PLA, 0,08 mm Schichten, 4 Wände, 100 % Füllung, Rand (Brim) 3 mm, keine Stützen. Die Teile liegen schon richtig herum. Passprobe, 4 Kugeln und 2 Stangen brauchen am P2S zusammen etwa 1,5 Stunden und 6 g.
+- Zuerst Passprobe und Kugeln drucken. Die Passprobe hat drei Pfannen mit 1, 2 und 3 Punkten. Die Kugel hineindrücken: Richtig ist die Pfanne, in der sie sich leicht dreht und **nicht wackelt**. Dann beide Stangen mit dieser Punktezahl drucken.
+- Geht die Kugel überall streng, die Pfannen mit etwas Fett einreiben und oft hin und her bewegen.
+
 ## Platinen bestellen
 
 [`gerber/Sensorplatine_Gerber.zip`](gerber/Sensorplatine_Gerber.zip) und [`gerber/Sockelplatine_Gerber.zip`](gerber/Sockelplatine_Gerber.zip) einzeln beim Leiterplattenhersteller der Wahl hochladen. Die ZIPs enthalten Gerber-Daten (RS-274X) und Excellon-Bohrdateien. Bestellt wurde damit noch nicht, also die Vorschau des Herstellers prüfen.

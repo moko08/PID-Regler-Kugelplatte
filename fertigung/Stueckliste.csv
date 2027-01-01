@@ -28,11 +28,11 @@ Mechanik;1;Tischtennisball 40 mm;;;weiss oder orange
 ;1;Scheibe klares Acrylglas oder Glas;150 mm rund, 4 mm dick;;Kante glatt, nicht scharf
 ;2;Servo MG90S;;;mit Metallgetriebe und einarmigem Hebel
 ;4;Skate-Lager 608;8 x 22 x 7 mm;;
-;4;Kugelgelenk M2 (Pfanne und Kugelbolzen);Kugel 4,8 mm;;aus dem Modellbau, muss sich nach jeder Seite mindestens 15 Grad kippen lassen
-;2;Gewindestange M2;42 mm lang;;
+;4;Kugelgelenk M2 (Pfanne und Kugelbolzen);Kugel 4,8 mm;;aus dem Modellbau, muss sich nach jeder Seite mindestens 15 Grad kippen lassen. Kann man auch selber drucken, siehe README
+;2;Gewindestange M2;42 mm lang;;entfaellt mit gedruckten Kugelgelenken
 ;8;Magnet rund 5 x 2 mm;;;4 in die Glashalter, 4 unter die Scheibe
 ;10;Einschmelzgewinde M2;3,2 x 4 mm;;4 Kreuz, 4 Boden, 2 Traeger
-;8;Schraube M2 x 4,5;4 bis 5 mm lang, Kopf hoechstens 4,3 mm breit;;4 Lagerdeckel, 4 Sockelplatine
+;8;Schraube M2 x 4,5;4 bis 5 mm lang, Kopf hoechstens 4,3 mm breit;;4 Lagerdeckel, 4 Sockelplatine. Mit gedruckten Kugelgelenken 4 mehr
 ;12;Linsenkopfschraube M3 x 12;Kopf hoechstens 6 mm breit;;4 Saeule, 4 Boden, 4 Glashalter
 ;4;Linsenkopfschraube M3 x 10;;;halten die Servos
 ;4;Scheibe M3;7 mm aussen;;unter die Schrauben der Servos

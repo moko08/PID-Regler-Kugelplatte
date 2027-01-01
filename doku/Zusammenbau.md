@@ -19,6 +19,7 @@
 | Servo MG90S mit einarmigem Hebel | 2 | |
 | Kugelgelenk M2 (Pfanne und Kugelbolzen) | 4 | Kugel 4,8 mm, muss sich nach jeder Seite mindestens 15° kippen lassen |
 | Gewindestange M2 | 2 | je 42 mm lang |
+| *oder gedruckt:* Kugel und Stange | 4 und 2 | [selber drucken](../fertigung/README.md#kugelgelenke-selber-drucken), dazu 4 Schrauben M2 x 4,5 mehr |
 | Einschmelzgewinde M2 | 10 | 3,2 x 4 mm |
 | Schraube M2 x 4,5 | 8 | 4 bis 5 mm lang, Kopf höchstens 4,3 mm breit |
 | Linsenkopfschraube M3 x 12 | 12 | schneidet sich ins Plastik |
@@ -69,6 +70,14 @@ Die Druckdateien liegen in [`fertigung/3D-Druck`](../fertigung/3D-Druck), das Mo
 3. Stangen von oben durch die Langlöcher stecken, unten und oben auf die Kugeln drücken.
 
 ![Gelenk mit Stange](../bilder/Antrieb.png)
+
+### Mit gedruckten Kugelgelenken
+
+1. Statt der Kugelbolzen die gedruckten Kugeln nehmen: schmale Seite an den Servohebel oder an die Lasche, Schraube M2 x 4,5 von vorne durch die Kugel. Am Hebel wieder das Loch 15 mm von der Mitte weg verwenden. Dort keine längere Schraube nehmen, sonst streift sie hinten am Servo.
+2. Die Stangen sind schon 58 mm lang, einzustellen gibt es nichts.
+3. Stange von oben durch das Langloch stecken, dann die Pfannen von vorne auf die Kugeln drücken, bis sie einrasten.
+
+![Antrieb mit gedruckten Kugelgelenken](../bilder/Antrieb_gedruckt.png)
 
 ## 6. Zumachen
 
