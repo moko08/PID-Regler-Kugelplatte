@@ -11,9 +11,9 @@ Ohne `wlan_privat.h` läuft die Firmware auch, dann aber mit dem Platzhalter-Pas
 ## Aufspielen
 
 1. In VS Code: PlatformIO > Open Project > diesen Ordner `firmware` wählen.
-2. Die USB-C-Buchse am Sockel mit dem Computer verbinden. Am DevKit selbst nichts anstecken.
+2. Die USB-C-Buchse am Sockel mit dem Computer verbinden.
 3. In VS Code unten auf den Pfeil (Upload) klicken.
-4. Findet der Computer das Board beim ersten Mal nicht: am DevKit BOOT gedrückt halten, kurz RESET drücken, BOOT loslassen und noch einmal hochladen. Danach einmal RESET drücken. Deshalb das erste Aufspielen vor dem Zuschrauben machen.
+4. Findet der Computer das Board beim ersten Mal nicht: auf der Sockelplatine BOOT gedrückt halten, kurz RESET drücken, BOOT loslassen und noch einmal hochladen. Danach einmal RESET drücken. Deshalb das erste Aufspielen vor dem Zuschrauben machen.
 
 ### Ohne Platte ausprobieren
 

@@ -39,7 +39,7 @@ Das muss der Hersteller mindestens können:
 
 - Bahnbreite 0,2 mm, Abstand 0,2 mm
 - Bohrung 0,3 mm, Via außen 0,7 mm
-- Lötstopplack 0,15 mm breit zwischen den Beinchen von U1
+- Lötstopplack 0,15 mm breit zwischen den Beinchen von U1 auf der Sensorplatine
 - Kupfer bis 0,18 mm an die zwei Führungslöcher der USB-C-Buchse
 
 Löten von Hand: [Platinen](../platine/README.md)

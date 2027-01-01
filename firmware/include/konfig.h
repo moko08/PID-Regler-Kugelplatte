@@ -4,8 +4,8 @@
 
 #define WLAN_KANAL 11                    // 1, 6 oder 11; mehrere Geraete im Raum auf verschiedene Kanaele legen
 
-// Pins am ESP32-S3-DevKit
-#define PIN_SENSOREN 1                   // SIG vom CD74HC4067
+// Pins am ESP32-S3, wie auf der Sockelplatine verdrahtet
+#define PIN_SENSOREN 8                   // SIG vom CD74HC4067
 #define PIN_WAHL_0 4                     // S0 bis S3: welcher der 16 Sensoren
 #define PIN_WAHL_1 5
 #define PIN_WAHL_2 6

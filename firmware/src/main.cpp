@@ -137,8 +137,9 @@ static void lesen() {                                    // alle Befehle der Web
 }
 
 void setup() {
-  for (int pin : {38, 48}) rgbLedWrite(pin, 0, 0, 0);                              // bunte Lampe am DevKit aus, sie haengt je nach Ausfuehrung an Pin 38 oder 48
-#ifndef SIMULATION
+#ifdef SIMULATION
+  for (int pin : {38, 48}) rgbLedWrite(pin, 0, 0, 0);                              // bunte Lampe am Testboard aus, sie haengt je nach Ausfuehrung an Pin 38 oder 48
+#else
   for (int pin : {PIN_SERVO_X, PIN_SERVO_Y}) { ledcAttach(pin, 50, 14); ledcWrite(pin, 0); }
 #endif
   Serial.begin(115200);

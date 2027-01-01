@@ -3,7 +3,7 @@
 Zwei schwarze Platinen, je 2 Lagen und 1,6 mm dick. Stand: gezeichnet und am Computer geprüft, noch nicht gebaut.
 
 - **Sensorplatine**, 150 mm rund, direkt unter dem Glas: oben die 16 Lichtsensoren, unten alles andere.
-- **Sockelplatine**, 71 x 59 mm, im Sockel: trägt das ESP32-S3-DevKit, die USB-C-Buchse und die Stecker für die Servos.
+- **Sockelplatine**, 71 x 59 mm, im Sockel: trägt den ESP32-S3, den Spannungsregler, die USB-C-Buchse und die Stecker für die Servos.
 
 ![Sensorplatine von oben](../bilder/Platte_von_oben.png)
 
@@ -30,19 +30,20 @@ Beim Löten hilft die interaktive Bestückungsliste ([Sensorplatine](https://mok
 
 ## Sockelplatine löten
 
-1. Zuerst die USB-C-Buchse J2, dann R1 bis R4 und C2.
-2. Zwei Buchsenleisten 1x22 für das DevKit. Auf der Seite der USB-C-Buchse gibt es eine Lochreihe, gegenüber zwei nebeneinander: Die nehmen, in die das eigene DevKit passt (22,9 oder 25,4 mm Abstand). Am einfachsten das DevKit zum Löten in die Leisten stecken.
-3. J3 und J4 sind **liegende** Stiftleisten, die Stifte zeigen von der Platine weg. Stehende passen nicht, darüber ist zu wenig Platz.
-4. Wannenstecker J1, Einkerbung wie im Aufdruck.
-5. Elko C1, **Minusstreifen auf die Seite ohne Plus-Zeichen.**
-6. DevKit so aufstecken, dass seine USB-Buchsen auf der Seite mit dem Aufdruck „USB“ sind und die Antenne bei „ANTENNE“.
+1. Zuerst die USB-C-Buchse J2. Ihre Beinchen stehen am engsten: Flussmittel nehmen und mit der Lupe auf Brücken prüfen.
+2. Das Modul U1 so auflegen, dass seine Antenne über der Aussparung liegt. Eine Ecke anlöten, ausrichten, die gegenüberliegende Ecke anlöten, dann die Reihen. Die Fläche unter dem Modul muss man nicht löten, laut Datenblatt geht es auch ohne.
+3. Spannungsregler U2, dann die Widerstände und die kleinen Kondensatoren.
+4. Die Taster S1 (RESET) und S2 (BOOT). Sie gehen in jeder Richtung, in der sie in die Löcher passen.
+5. J3 und J4 sind **liegende** Stiftleisten, die Stifte zeigen von der Platine weg. Stehende passen nicht, darüber ist zu wenig Platz.
+6. Wannenstecker J1, Einkerbung wie im Aufdruck.
+7. Zuletzt Elko C1, **Minusstreifen auf die Seite ohne Plus-Zeichen.**
 
 Vor dem ersten Einschalten mit dem Multimeter prüfen, dass 5 V und 3,3 V keinen Kurzschluss nach GND haben.
 
 ## Strom
 
 - USB-C-Netzteil mit 5 V und mindestens 2 A an der Buchse hinten am Sockel. Über dieselbe Buchse spielt man auch die Firmware auf.
-- **Nie gleichzeitig ein zweites USB-Kabel am DevKit anstecken.**
+- Der Spannungsregler U2 macht aus den 5 V die 3,3 V für den ESP32 und die Lichtsensoren.
 - Ein Anschluss am Computer reicht zum Aufspielen. Zum Regeln das Netzteil nehmen, die Servos brauchen kurzzeitig mehr Strom.
 
 ## Flachbandkabel (J1 auf beiden Platinen)
@@ -50,7 +51,7 @@ Vor dem ersten Einschalten mit dem Multimeter prüfen, dass 5 V und 3,3 V keinen
 | Pin | Signal | Pin | Signal |
 |---|---|---|---|
 | 1 | 5 V | 2 | LED_EIN (GPIO 10) |
-| 3 | GND | 4 | SIG, Messwert (GPIO 1) |
+| 3 | GND | 4 | SIG, Messwert (GPIO 8) |
 | 5 | GND | 6 | 3,3 V |
 | 7 | S0 (GPIO 4) | 8 | S1 (GPIO 5) |
 | 9 | S2 (GPIO 6) | 10 | S3 (GPIO 7) |
@@ -63,4 +64,4 @@ Immer zwei LEDs hängen hintereinander mit 120 Ω an 5 V, das sind etwa 19 mA. Q
 
 ## Quellen
 
-Anschlüsse und Werte aus den Datenblättern: [TEFT4300](https://www.vishay.com/docs/81549/teft4300.pdf), [TSAL4400](https://www.vishay.com/docs/81006/tsal4400.pdf), [CD74HC4067](https://www.ti.com/lit/ds/symlink/cd74hc4067.pdf), [SI2302DDS](https://www.vishay.com/docs/63653/si2302dds.pdf). Schaltung, Bibliothek und Platinen sind selbst gezeichnet.
+Anschlüsse und Werte aus den Datenblättern: [TEFT4300](https://www.vishay.com/docs/81549/teft4300.pdf), [TSAL4400](https://www.vishay.com/docs/81006/tsal4400.pdf), [CD74HC4067](https://www.ti.com/lit/ds/symlink/cd74hc4067.pdf), [SI2302DDS](https://www.vishay.com/docs/63653/si2302dds.pdf), [ESP32-S3-WROOM-1](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf), [AP2112](https://www.diodes.com/assets/Datasheets/AP2112.pdf). Schaltung, Bibliothek und Platinen sind selbst gezeichnet.

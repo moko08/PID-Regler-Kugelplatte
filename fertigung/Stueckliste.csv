@@ -11,15 +11,19 @@ C1;1;100 nF;0805;603-CC805KRX7R9BB104;
 C2;1;Elko 100 uF 16 V;8 mm rund, hoechstens 7,5 mm hoch, Raster 2,5 mm;667-ECE-A1CKS101;niedrige Bauform nehmen, sitzt unten an der Platine
 J1;1;Wannenstecker 2x5;Raster 2,54 mm, gerade;710-61201021621;
 Sockelplatine;1;schwarz, 71 x 59 mm, 1,6 mm;Leiterplatte;;gerber/Sockelplatine_Gerber.zip
-U1;1;ESP32-S3-DevKitC-1;Modul, 2x22 Stifte;356-ESP32S3DKC1N16R8;jede Ausfuehrung mit mindestens 4 MB Speicher
-U1;2;Buchsenleiste 1x22;Raster 2,54 mm, 8,5 mm hoch;200-SSW12201GS;darauf steckt das DevKit
+U1;1;ESP32-S3-WROOM-1-N4;Modul mit eingebauter Antenne;356-ESP32-S3WROOM1N4;mehr Speicher (N8, N16) geht auch. Nicht die Ausfuehrung 1U, die hat keine Antenne
+U2;1;Spannungsregler AP2112K-3.3;SOT23-5;621-AP2112K-3.3TRG1;
+S1 S2;2;Taster C&K PTS645SL50-2 LFS;6 x 6 mm, bedrahtet, 5 mm hoch;611-PTS645SL502;RESET und BOOT
 J1;1;Wannenstecker 2x5;Raster 2,54 mm, gerade;710-61201021621;
 J2;1;USB-C-Buchse GCT USB4105-GF-A;SMD, 16-polig;640-USB4105-GF-A;
 J3 J4;2;Stiftleiste 1x3 abgewinkelt (90 Grad);Raster 2,54 mm;710-61300311021;fuer die Servostecker, keine geraden nehmen
 R1 R2;2;5,1 k;0805;603-RC0805FR-075K1L;
 R3 R4;2;220 Ohm;0805;603-RC0805FR-13220RL;
+R5;1;10 k;0805;603-RC0805FR-0710KL;
 C1;1;Elko 470 uF 10 V;8 mm rund, hoechstens 11,5 mm hoch, Raster 3,5 mm;667-EEU-FR1A471;
-C2;1;100 nF;0805;603-CC805KRX7R9BB104;
+C2 C6;2;100 nF;0805;603-CC805KRX7R9BB104;
+C3 C4 C5;3;22 uF 10 V;0805;81-GRM21BR61A226ME4L;
+C7;1;1 uF;0805;187-CL21B105KBFNNNE;
 Mechanik;1;Tischtennisball 40 mm;;;weiss oder orange
 ;1;Scheibe klares Acrylglas oder Glas;150 mm rund, 4 mm dick;;Kante glatt, nicht scharf
 ;2;Servo MG90S;;;mit Metallgetriebe und einarmigem Hebel
