@@ -1,0 +1,40 @@
+﻿Bezeichner;Anzahl;Wert;Gehaeuse;Hinweis
+Sensorplatine;1;schwarz, 150 mm rund, 1,6 mm;Leiterplatte;gerber/Sensorplatine_Gerber.zip
+D1-D16;16;IR-LED TSAL4400;3 mm bedrahtet;hell, langes Bein zum Punkt. Ein paar mehr bestellen
+Q1-Q16;16;Fototransistor TEFT4300;3 mm bedrahtet;schwarz, langes Bein zum Punkt. Ein paar mehr bestellen
+U1;1;CD74HC4067M96;SOIC-24 breit (7,5 mm);Umschalter mit 16 Kanaelen
+Q17;1;AO3400A;SOT23;schaltet die LEDs
+R1-R16;16;2,2 k;0805;
+R17-R24;8;120 Ohm;0805;
+R25;1;100 Ohm;0805;
+R26;1;100 k;0805;
+C1;1;100 nF;0805;
+C2;1;Elko 100 uF 16 V;6,3 mm rund, hoechstens 7,5 mm hoch;niedrige Bauform nehmen, sitzt unten an der Platine
+J1;1;Wannenstecker 2x5;Raster 2,54 mm, gerade;
+Sockelplatine;1;schwarz, 71 x 59 mm, 1,6 mm;Leiterplatte;gerber/Sockelplatine_Gerber.zip
+U1;1;ESP32-S3-DevKitC-1;Modul, 2x22 Stifte;jede Ausfuehrung mit mindestens 4 MB Speicher
+U1;2;Buchsenleiste 1x22;Raster 2,54 mm, 8,5 mm hoch;darauf steckt das DevKit
+J1;1;Wannenstecker 2x5;Raster 2,54 mm, gerade;
+J2;1;USB-C-Buchse GCT USB4105-GF-A;SMD, 16-polig;
+J3 J4;2;Stiftleiste 1x3 abgewinkelt (90 Grad);Raster 2,54 mm;fuer die Servostecker, keine geraden nehmen
+R1 R2;2;5,1 k;0805;
+R3 R4;2;220 Ohm;0805;
+C1;1;Elko 470 uF 10 V;8 mm rund, hoechstens 11,5 mm hoch;
+C2;1;100 nF;0805;
+Mechanik;1;Tischtennisball 40 mm;;weiss oder orange
+;1;Scheibe Glas oder klares Acrylglas;150 mm rund, 3 mm dick;Kante rund geschliffen
+;2;Servo MG90S;;mit Metallgetriebe und einarmigem Hebel
+;4;Skate-Lager 608;8 x 22 x 7 mm;
+;4;Kugelgelenk M2 (Pfanne und Kugelbolzen);Kugel 4,8 mm;aus dem Modellbau, muss sich nach jeder Seite mindestens 15 Grad kippen lassen
+;2;Gewindestange M2;42 mm lang;
+;8;Magnet rund 5 x 2 mm;;4 in die Glashalter, 4 unter die Scheibe
+;10;Einschmelzgewinde M2;3,2 x 4 mm;4 Kreuz, 4 Boden, 2 Traeger
+;8;Schraube M2 x 4,5;4 bis 5 mm lang, Kopf hoechstens 4,3 mm breit;4 Lagerdeckel, 4 Sockelplatine
+;12;Linsenkopfschraube M3 x 12;Kopf hoechstens 6 mm breit;4 Saeule, 4 Boden, 4 Glashalter
+;4;Linsenkopfschraube M3 x 10;;halten die Servos
+;4;Scheibe M3;7 mm aussen;unter die Schrauben der Servos
+;4;Gummifuss selbstklebend;10 mm rund, mindestens 3 mm hoch;
+;1;Flachbandkabel 10-polig;15 cm lang, Raster 1,27 mm;
+;2;Pfostenstecker 2x5;Raster 2,54 mm;zum Aufpressen auf das Flachbandkabel
+;1;USB-C-Netzteil 5 V, 2 A;mit Kabel;
+;;Filament PLA;etwa 155 g Anthrazit, 30 g Orange;

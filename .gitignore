@@ -1,0 +1,15 @@
+# WLAN-Name und Passwort bleiben auf dem eigenen PC
+wlan_privat.h
+
+# PlatformIO und VS Code
+.pio/
+.vscode/
+
+# Python, Blender, Firmware-Test
+__pycache__/
+*.blend1
+pruefung/firmware/build/
+
+# Windows
+Thumbs.db
+desktop.ini
