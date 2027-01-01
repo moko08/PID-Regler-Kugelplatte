@@ -42,7 +42,9 @@ Die Druckdateien liegen in [`fertigung/3D-Druck`](../fertigung/3D-Druck), das Mo
 
 1. Säule von innen mit 4 Schrauben M3 x 12 auf das Gehäuse schrauben. Die zwei Arme der Säule stehen links und rechts.
 2. Flachbandkabel durch den Schlitz fädeln und **erst dann** den zweiten Stecker aufpressen. Mit Stecker passt es nicht durch. Die markierte Ader ist an beiden Steckern Pin 1.
-3. Servos von unten in die Halterungen schieben. Beim linken Servo zeigt die Welle nach hinten, beim vorderen nach links. Je 2 Schrauben M3 x 10 mit Scheibe halten sie fest.
+3. Gehäuse umdrehen und die Servos mit ihren Laschen in die Schlitze schieben, bis sie anstehen. Beim linken Servo zeigt die Welle nach hinten, beim vorderen nach links. In jeden Block eine Schraube M3 x 10 mit Scheibe drehen: Die Scheibe steht über den Schlitz hinaus und hält die Lasche fest. Die Löcher in den Laschen braucht man nicht.
+
+![Gehäuse von unten: ein Servo eingebaut, einer herausgezogen](../bilder/Servos.png)
 
 ## 3. Servohebel
 
