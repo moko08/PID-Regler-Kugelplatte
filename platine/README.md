@@ -11,10 +11,13 @@ Zwei schwarze Platinen, je 2 Lagen und 1,6 mm dick. Stand: gezeichnet und am Com
 |---|---|
 | [`Schaltplan.pdf`](Schaltplan.pdf) | Schaltplan, 1 Seite je Platine |
 | [`Bestueckungsplan.pdf`](Bestueckungsplan.pdf) | Lage aller Teile |
+| Interaktive Bestückungsliste: [Sensorplatine](https://moko08.github.io/PID-Regler-Kugelplatte/platine/Bestueckung_interaktiv_Sensorplatine.html), [Sockelplatine](https://moko08.github.io/PID-Regler-Kugelplatte/platine/Bestueckung_interaktiv_Sockelplatine.html) | Bestückungsliste mit Platinenansicht zum Abhaken, öffnet direkt im Browser. Dateien: [`Bestueckung_interaktiv_Sensorplatine.html`](Bestueckung_interaktiv_Sensorplatine.html), [`Bestueckung_interaktiv_Sockelplatine.html`](Bestueckung_interaktiv_Sockelplatine.html) |
 | `Sensorplatine.sch`, `.brd`, `.lbr` | Schaltplan, Platine und Bibliothek im EAGLE-Format |
 | `Sockelplatine.sch`, `.brd`, `.lbr` | dasselbe für die Sockelplatine |
 
 Bestellen: [Fertigung](../fertigung/README.md#platinen-bestellen)
+
+Beim Löten hilft die interaktive Bestückungsliste ([Sensorplatine](https://moko08.github.io/PID-Regler-Kugelplatte/platine/Bestueckung_interaktiv_Sensorplatine.html), [Sockelplatine](https://moko08.github.io/PID-Regler-Kugelplatte/platine/Bestueckung_interaktiv_Sockelplatine.html)): Zeile antippen, dann ist die Lage auf der Platine markiert und Pin 1 hervorgehoben. Pin 1 ist bei den LEDs und Fototransistoren das lange Bein, bei den Elkos Plus. Die Häkchen bleiben nur im eigenen Browser gespeichert.
 
 ## Sensorplatine löten
 
